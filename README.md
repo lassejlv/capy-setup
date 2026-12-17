@@ -6,6 +6,8 @@ I correct agents all day, and I used to lose all of it when a thread ended. Now 
 
 > I'm a Capy ambassador and get Capy for free. This is the setup I actually use on my own projects.
 
+assembled by my capy threads. a real run start to finish: [lassejlv/runtion#1](https://github.com/lassejlv/runtion/pull/1)
+
 ## Install
 
 1. Upload [personal-drive/AGENTS.md](personal-drive/AGENTS.md) to the root of your personal drive. If you already have one, ask a thread to merge it into yours.
